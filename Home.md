@@ -6,6 +6,9 @@ developers.schematiacal.com
 ```
 
 Use socket.io to call emit an event: ```update_map```
+
+##Payload:
+```
 {
   pings: [
    "mac":"the_mac_address",
@@ -18,4 +21,4 @@ Use socket.io to call emit an event: ```update_map```
   ]
 }
 
-
+```
