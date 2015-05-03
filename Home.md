@@ -8,6 +8,7 @@ developers.schematiacal.com
 Use socket.io to call emit an event: ```update_map```
 
 ##Payload:
+
 ```
 {
   /* The device measuring the signals */
@@ -35,11 +36,15 @@ Use socket.io to call emit an event: ```update_map```
 
 ###Getting Your Location:
 ####Emit:
+
 ```find_loc_from_anchors```
+
 #####Payload:
+
 Same as above
 
 ####Listen for the response:
+
 ```
 target_calced
 ```
