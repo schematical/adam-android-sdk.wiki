@@ -37,7 +37,9 @@ Use socket.io to call emit an event: ```update_map```
 ###Getting Your Location:
 ####Emit:
 
-```find_loc_from_anchors```
+``` 
+find_loc_from_anchors 
+```
 
 #####Payload:
 
